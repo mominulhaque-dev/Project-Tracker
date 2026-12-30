@@ -1,0 +1,31 @@
+{
+  "name": "texan-agency-project-tracker",
+  "version": "1.0.0",
+  "description": "Texan Agency Project Sheet Parser & Tracker with Node.js, Express, Mongoose, and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "texan-agency",
+    "project-tracker",
+    "sheet-parser",
+    "mongodb",
+    "express"
+  ],
+  "author": "Texan Agency",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

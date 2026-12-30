@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Texan Agency Project Tracker</title>
+  <script>
+    try { document.documentElement.dataset.theme = localStorage.getItem('texan_theme') || 'dark'; } catch {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="side">
+      <div class="brand">
+        <svg width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="60" height="60" rx="14" fill="#111317" stroke="#fcce10" stroke-width="2.5"/>
+          <path d="M32 11L37.4 24.1L51.5 25.3L40.8 34.6L44 48.5L32 41.1L20 48.5L23.2 34.6L12.5 25.3L26.6 24.1L32 11Z" fill="#fcce10"/>
+          <path d="M26 28H38M32 28V40" stroke="#111317" stroke-width="3.2" stroke-linecap="round"/>
+        </svg>
+        Texan Agency
+      </div>
+      <nav class="nav" id="nav" aria-label="Main"></nav>
+      <div class="side-foot">
+        <button type="button" id="btnSettings" data-act="settings" aria-label="Settings"></button>
+        <button type="button" id="btnTheme" data-act="theme"></button>
+        <button type="button" id="btnAccount" data-act="account"></button>
+      </div>
+    </header>
+    <main id="main"></main>
+  </div>
+
+  <dialog id="drawer" aria-labelledby="drawerTitle"></dialog>
+  <div id="toasts" popover="manual" role="status"></div>
+  <datalist id="clientNames"></datalist>
+
+  <script src="/parser.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
